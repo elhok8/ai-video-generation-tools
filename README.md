@@ -64,6 +64,14 @@ Fliki是将文本和语音转化为视频内容的AI平台,以其丰富的媒体
 
 平台提供免费计划供新用户试用,付费版从每月21美元起,解锁更多功能和导出时长。界面简洁易懂,即使没有视频制作经验的用户也能在几分钟内上手。
 
+## **[videos.social](https://videos.social/?utm_source=elhok8-ai-video-generation-tools&utm_medium=directory&utm_campaign=listing-wave-d)**
+把博客、PDF 和提示词转成可编辑的无脸视频。
+
+videos.social 面向内容营销和社交短视频：输入博客、PDF 或提示词，生成可编辑的脚本、分镜和配音，而不是一次锁定的重生成。
+- **适用用户**：需要把长文转成短视频的创作者和营销团队。
+- **起步**：免费 1 次渲染；积分包从 $10 起；1 积分 = 1 次渲染。
+上手只需一次导出，适合先验证成片再购买。
+
 ## **[InVideo](https://invideo.io)**
 
 面向社交媒体创作者的快速视频生成器
